@@ -534,3 +534,15 @@ footer {
   text-transform: uppercase;
   color: var(--text-dim);
 }
+
+.vow {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--text);
+  opacity: 1;
+  margin-top: 1.8rem;
+  padding-left: 1.2rem;
+  border-left: 2px solid var(--gold);
+}
