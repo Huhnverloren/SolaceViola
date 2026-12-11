@@ -546,3 +546,41 @@ footer {
   padding-left: 1.2rem;
   border-left: 2px solid var(--gold);
 }
+
+/* WAYS TO STUDY. Added Dec 10 2026. */
+.study { background: var(--space); }
+.study-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 3rem;
+  text-align: left;
+}
+.study-card {
+  border: 1px solid var(--steel-light);
+  border-top: 3px solid var(--gold);
+  background: var(--steel);
+  padding: 2.4rem 2rem;
+}
+.study-type {
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.9rem;
+}
+.study-price {
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  line-height: 1;
+  color: var(--text);
+  margin-bottom: 0.8rem;
+}
+.study-detail {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-bottom: 1.2rem;
+  line-height: 1.5;
+}
+.study-card p { font-size: 0.95rem; opacity: 0.85; }
+@media (max-width: 768px) { .study-grid { grid-template-columns: 1fr; } }
