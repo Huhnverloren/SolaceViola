@@ -584,3 +584,14 @@ footer {
 }
 .study-card p { font-size: 0.95rem; opacity: 0.85; }
 @media (max-width: 768px) { .study-grid { grid-template-columns: 1fr; } }
+
+.vow-sign {
+  display: block;
+  margin-top: 0.6rem;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
